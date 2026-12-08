@@ -16,9 +16,8 @@
 
 <p align="center">
   <a href="https://lee.videmantay.net"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=g&logoColor=white" /></a>
-  <a href="https://schooliki.com"><img src="https://img.shields.io/badge/Schooliki-6C5CE7?style=for-the-badge&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/videmantay"><img src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://www.youtube.com/@[YOUR-CHANNEL]"><img src="https://img.shields.io/badge/YouTube-demos-FF0000?style=for-the-badge&logoColor=white" /></a>
+ &nbsp;
+  <a href="https://linkedin.com/in/videmantay"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
 
 ---
