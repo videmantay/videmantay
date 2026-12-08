@@ -119,28 +119,6 @@ The name comes from the Greek *σκουλήκι* — "worm." Learning grows a li
   </tr>
 </table>
 
-### ▶️ Full walkthrough (90 seconds)
-
-https://github.com/user-attachments/assets/TODO-paste-your-video-link-here
-
-<details>
-<summary><b>🏗️ How it's built</b> (click to expand)</summary>
-<br/>
-
-```mermaid
-flowchart LR
-    T([👩‍🏫 Teacher]) --> FE
-    S([🧑‍🎓 Student]) --> FE
-    FE["React + Vite + Mantine<br/>Firebase Hosting"] --> AUTH["Firebase Auth<br/>role-based: teacher / student"]
-    FE --> DB[("Firestore")]
-    FE --> API["Python services<br/>Cloud Run"]
-    API --> GEM["Gemini<br/>lesson & routine generation"]
-    API --> EL["ElevenLabs<br/>listening audio"]
-    API --> AZ["Azure Speech<br/>speaking & pronunciation"]
-    API --> UN["Unsplash<br/>lesson imagery"]
-    FE --> LMS["Google Classroom / Canvas sync"]
-```
-
 **Some problems I've worked through**
 - 🗣️ Keeping speech recognition in the *target* language when students code-switch mid-sentence
 - 👥 Distinct teacher vs. student experiences — separate routes, permissions, and color identity
@@ -162,7 +140,7 @@ flowchart LR
       <p>A real-time voice + video AI avatar that answers recruiters' questions about my work — in English, Spanish and Portuguese. Questions it can't answer get logged for me instead of guessed.</p>
       <p>
         <img src="https://img.shields.io/badge/LiveKit-agents-1F1F1F?style=flat-square" />
-        <img src="https://img.shields.io/badge/Tavus-avatar-5B5BD6?style=flat-square" />
+        <img src="https://img.shields.io/badge/Tavus-avatar-005BD6?style=flat-square" />
         <img src="https://img.shields.io/badge/ElevenLabs-voice-000000?style=flat-square" />
         <img src="https://img.shields.io/badge/FastAPI-Cloud%20Run-009688?style=flat-square&logo=fastapi&logoColor=white" />
       </p>
@@ -236,11 +214,6 @@ I don't just speak three languages. I build products for them, in them, and teac
 | New tools fail when teachers aren't trained | I demo, onboard, and support — the forward-deployed part comes naturally |
 
 ---
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=videmantay&show_icons=true&hide_border=true&title_color=6C5CE7&icon_color=6C5CE7&count_private=true" height="160" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=videmantay&layout=compact&hide_border=true&title_color=6C5CE7" height="160" alt="Top languages" />
-</p>
 
 <p align="center">
   <i>Let's talk. · ¿Hablamos? · Bora conversar?</i><br/>
