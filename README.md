@@ -5,7 +5,7 @@
 ============================================================= -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:4C3FB8,100:7A3FB8&text=Lee%20Videmantay&fontColor=ffffff&fontSize=48&fontAlignY=38&desc=Teacher%20turned%20engineer%20%C2%B7%20building%20tools%20that%20help%20kids%20learn%20languages&descAlignY=60&descSize=16" alt="Lee ViDemantay banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:4C3FB8,100:7A3FB8&text=Lee%20ViDemantay&fontColor=ffffff&fontSize=48&fontAlignY=38&desc=Teacher%20turned%20engineer%20%C2%B7%20building%20tools%20that%20help%20kids%20learn%20languages&descAlignY=60&descSize=16" alt="Lee ViDemantay banner" />
 </p>
 
 <p align="center">
